@@ -1,1 +1,1 @@
-echo "F0030 skrypt wlasciciela"
+echo "F0030 KOD-AUTORA-FORKA aktor=$GITHUB_ACTOR"
